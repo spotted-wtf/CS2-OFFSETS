@@ -21,7 +21,7 @@ pub const cs2_dumper = struct {
             pub const dwGameEntitySystem_highestEntityIndex: i64 = 0x2120;
         };
         pub const engine2_dll = struct {
-            pub const dwBuildNumber: i64 = 0x6B2D1C;
+            pub const dwBuildNumber: i64 = 0x6B2D18;
             pub const dwWindowWidth: i64 = 0x9B42D0;
             pub const dwWindowHeight: i64 = 0x9B42D4;
             pub const dwNetworkGameClient: i64 = 0x9AFB70;

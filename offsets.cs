@@ -21,7 +21,7 @@ public static partial class cs2_dumper {
             public const long dwGameEntitySystem_highestEntityIndex = 0x2120;
         }
         public static partial class engine2_dll {
-            public const long dwBuildNumber = 0x6B2D1C;
+            public const long dwBuildNumber = 0x6B2D18;
             public const long dwWindowWidth = 0x9B42D0;
             public const long dwWindowHeight = 0x9B42D4;
             public const long dwNetworkGameClient = 0x9AFB70;

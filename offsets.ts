@@ -21,7 +21,7 @@ export namespace cs2_dumper {
             export const dwGameEntitySystem_highestEntityIndex = 0x2120;
         }
         export namespace engine2_dll {
-            export const dwBuildNumber = 0x6B2D1C;
+            export const dwBuildNumber = 0x6B2D18;
             export const dwWindowWidth = 0x9B42D0;
             export const dwWindowHeight = 0x9B42D4;
             export const dwNetworkGameClient = 0x9AFB70;

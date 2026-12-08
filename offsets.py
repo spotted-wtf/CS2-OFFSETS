@@ -20,7 +20,7 @@ class cs2_dumper:
             dwServerConfirmedReservation = 0x2575748
             dwGameEntitySystem_highestEntityIndex = 0x2120
         class engine2_dll:
-            dwBuildNumber = 0x6B2D1C
+            dwBuildNumber = 0x6B2D18
             dwWindowWidth = 0x9B42D0
             dwWindowHeight = 0x9B42D4
             dwNetworkGameClient = 0x9AFB70

@@ -22,7 +22,7 @@ pub mod cs2_dumper {
             pub const dwGameEntitySystem_highestEntityIndex: i64 = 0x2120;
         }
         pub mod engine2_dll {
-            pub const dwBuildNumber: i64 = 0x6B2D1C;
+            pub const dwBuildNumber: i64 = 0x6B2D18;
             pub const dwWindowWidth: i64 = 0x9B42D0;
             pub const dwWindowHeight: i64 = 0x9B42D4;
             pub const dwNetworkGameClient: i64 = 0x9AFB70;

@@ -23,7 +23,7 @@ namespace cs2_dumper {
             inline constexpr std::ptrdiff_t dwGameEntitySystem_highestEntityIndex = 0x2120;
         }
         namespace engine2_dll {
-            inline constexpr std::ptrdiff_t dwBuildNumber = 0x6B2D1C;
+            inline constexpr std::ptrdiff_t dwBuildNumber = 0x6B2D18;
             inline constexpr std::ptrdiff_t dwWindowWidth = 0x9B42D0;
             inline constexpr std::ptrdiff_t dwWindowHeight = 0x9B42D4;
             inline constexpr std::ptrdiff_t dwNetworkGameClient = 0x9AFB70;
