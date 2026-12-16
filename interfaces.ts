@@ -11,10 +11,10 @@ export namespace cs2_dumper {
             export const SinglePlayerSharedMemory001 = 0x140260;
         }
         export namespace tier0_dll {
-            export const VEngineCvar007 = 0x3AC670;
-            export const TestScriptMgr001 = 0x3A1960;
-            export const VProcessUtils002 = 0x3A1820;
-            export const VStringTokenSystem001 = 0x3D3300;
+            export const VEngineCvar007 = 0x4C7270;
+            export const TestScriptMgr001 = 0x4B89A0;
+            export const VProcessUtils002 = 0x4B8860;
+            export const VStringTokenSystem001 = 0x4EDF00;
         }
         export namespace client_dll {
             export const LegacyGameUI001 = 0x223C1A0;
@@ -91,7 +91,7 @@ export namespace cs2_dumper {
             export const NavSystem001 = 0x12C000;
         }
         export namespace particles_dll {
-            export const ParticleSystemMgr003 = 0x65AEE0;
+            export const ParticleSystemMgr003 = 0x65AEC0;
         }
         export namespace vphysics2_dll {
             export const VPhysics2_Interface_001 = 0x460E60;
@@ -114,16 +114,16 @@ export namespace cs2_dumper {
             export const MATCHFRAMEWORK_001 = 0x1B7080;
         }
         export namespace scenesystem_dll {
-            export const SceneUtils_001 = 0x676760;
-            export const SceneSystem_002 = 0x91FB20;
-            export const RenderingPipelines_001 = 0x675A00;
+            export const SceneUtils_001 = 0x676740;
+            export const SceneSystem_002 = 0x91FAE0;
+            export const RenderingPipelines_001 = 0x6759E0;
         }
         export namespace soundsystem_dll {
-            export const SoundSystem001 = 0x532470;
+            export const SoundSystem001 = 0x532440;
             export const VMixEditTool001 = 0x5941BBF;
-            export const SoundOpSystem001 = 0x532B70;
-            export const SoundOpSystemEdit001 = 0x532A80;
-            export const SoundBugBugService001_Client = 0x532C90;
+            export const SoundOpSystem001 = 0x532B40;
+            export const SoundOpSystemEdit001 = 0x532A50;
+            export const SoundBugBugService001_Client = 0x532C60;
         }
         export namespace pulse_system_dll {
             export const IPulseSystem_001 = 0x238120;
@@ -138,10 +138,10 @@ export namespace cs2_dumper {
             export const FlattenedSerializersVersion001 = 0x272A30;
         }
         export namespace worldrenderer_dll {
-            export const WorldRendererMgr001 = 0x236D40;
+            export const WorldRendererMgr001 = 0x236D60;
         }
         export namespace resourcesystem_dll {
-            export const ResourceSystem013 = 0x89230;
+            export const ResourceSystem013 = 0x89240;
         }
         export namespace scenefilecache_dll {
             export const SceneFileCache002 = 0x11D478;
@@ -152,18 +152,18 @@ export namespace cs2_dumper {
             export const AnimationSystemUtils_001 = 0x83F6D8;
         }
         export namespace materialsystem2_dll {
-            export const TextLayout_001 = 0x14BCC0;
-            export const FontManager_001 = 0x1638E0;
-            export const MaterialUtils_001 = 0x14BD30;
-            export const VMaterialSystem2_001 = 0x163530;
-            export const PostProcessingSystem_001 = 0x14BC60;
+            export const TextLayout_001 = 0x16BCC0;
+            export const FontManager_001 = 0x183910;
+            export const MaterialUtils_001 = 0x16BD30;
+            export const VMaterialSystem2_001 = 0x183560;
+            export const PostProcessingSystem_001 = 0x16BC60;
         }
         export namespace filesystem_stdio_dll {
             export const VFileSystem017 = 0x2143D0;
             export const VAsyncFileSystem2_001 = 0x214610;
         }
         export namespace panoramauiclient_dll {
-            export const PanoramaUIClient001 = 0x270710;
+            export const PanoramaUIClient001 = 0x26F710;
         }
         export namespace rendersystemdx11_dll {
             export const RenderUtils_001 = 0x434BD0;

@@ -13,10 +13,10 @@ namespace cs2_dumper {
             inline constexpr std::ptrdiff_t SinglePlayerSharedMemory001 = 0x140260;
         }
         namespace tier0_dll {
-            inline constexpr std::ptrdiff_t VEngineCvar007 = 0x3AC670;
-            inline constexpr std::ptrdiff_t TestScriptMgr001 = 0x3A1960;
-            inline constexpr std::ptrdiff_t VProcessUtils002 = 0x3A1820;
-            inline constexpr std::ptrdiff_t VStringTokenSystem001 = 0x3D3300;
+            inline constexpr std::ptrdiff_t VEngineCvar007 = 0x4C7270;
+            inline constexpr std::ptrdiff_t TestScriptMgr001 = 0x4B89A0;
+            inline constexpr std::ptrdiff_t VProcessUtils002 = 0x4B8860;
+            inline constexpr std::ptrdiff_t VStringTokenSystem001 = 0x4EDF00;
         }
         namespace client_dll {
             inline constexpr std::ptrdiff_t LegacyGameUI001 = 0x223C1A0;
@@ -93,7 +93,7 @@ namespace cs2_dumper {
             inline constexpr std::ptrdiff_t NavSystem001 = 0x12C000;
         }
         namespace particles_dll {
-            inline constexpr std::ptrdiff_t ParticleSystemMgr003 = 0x65AEE0;
+            inline constexpr std::ptrdiff_t ParticleSystemMgr003 = 0x65AEC0;
         }
         namespace vphysics2_dll {
             inline constexpr std::ptrdiff_t VPhysics2_Interface_001 = 0x460E60;
@@ -116,16 +116,16 @@ namespace cs2_dumper {
             inline constexpr std::ptrdiff_t MATCHFRAMEWORK_001 = 0x1B7080;
         }
         namespace scenesystem_dll {
-            inline constexpr std::ptrdiff_t SceneUtils_001 = 0x676760;
-            inline constexpr std::ptrdiff_t SceneSystem_002 = 0x91FB20;
-            inline constexpr std::ptrdiff_t RenderingPipelines_001 = 0x675A00;
+            inline constexpr std::ptrdiff_t SceneUtils_001 = 0x676740;
+            inline constexpr std::ptrdiff_t SceneSystem_002 = 0x91FAE0;
+            inline constexpr std::ptrdiff_t RenderingPipelines_001 = 0x6759E0;
         }
         namespace soundsystem_dll {
-            inline constexpr std::ptrdiff_t SoundSystem001 = 0x532470;
+            inline constexpr std::ptrdiff_t SoundSystem001 = 0x532440;
             inline constexpr std::ptrdiff_t VMixEditTool001 = 0x5941BBF;
-            inline constexpr std::ptrdiff_t SoundOpSystem001 = 0x532B70;
-            inline constexpr std::ptrdiff_t SoundOpSystemEdit001 = 0x532A80;
-            inline constexpr std::ptrdiff_t SoundBugBugService001_Client = 0x532C90;
+            inline constexpr std::ptrdiff_t SoundOpSystem001 = 0x532B40;
+            inline constexpr std::ptrdiff_t SoundOpSystemEdit001 = 0x532A50;
+            inline constexpr std::ptrdiff_t SoundBugBugService001_Client = 0x532C60;
         }
         namespace pulse_system_dll {
             inline constexpr std::ptrdiff_t IPulseSystem_001 = 0x238120;
@@ -140,10 +140,10 @@ namespace cs2_dumper {
             inline constexpr std::ptrdiff_t FlattenedSerializersVersion001 = 0x272A30;
         }
         namespace worldrenderer_dll {
-            inline constexpr std::ptrdiff_t WorldRendererMgr001 = 0x236D40;
+            inline constexpr std::ptrdiff_t WorldRendererMgr001 = 0x236D60;
         }
         namespace resourcesystem_dll {
-            inline constexpr std::ptrdiff_t ResourceSystem013 = 0x89230;
+            inline constexpr std::ptrdiff_t ResourceSystem013 = 0x89240;
         }
         namespace scenefilecache_dll {
             inline constexpr std::ptrdiff_t SceneFileCache002 = 0x11D478;
@@ -154,18 +154,18 @@ namespace cs2_dumper {
             inline constexpr std::ptrdiff_t AnimationSystemUtils_001 = 0x83F6D8;
         }
         namespace materialsystem2_dll {
-            inline constexpr std::ptrdiff_t TextLayout_001 = 0x14BCC0;
-            inline constexpr std::ptrdiff_t FontManager_001 = 0x1638E0;
-            inline constexpr std::ptrdiff_t MaterialUtils_001 = 0x14BD30;
-            inline constexpr std::ptrdiff_t VMaterialSystem2_001 = 0x163530;
-            inline constexpr std::ptrdiff_t PostProcessingSystem_001 = 0x14BC60;
+            inline constexpr std::ptrdiff_t TextLayout_001 = 0x16BCC0;
+            inline constexpr std::ptrdiff_t FontManager_001 = 0x183910;
+            inline constexpr std::ptrdiff_t MaterialUtils_001 = 0x16BD30;
+            inline constexpr std::ptrdiff_t VMaterialSystem2_001 = 0x183560;
+            inline constexpr std::ptrdiff_t PostProcessingSystem_001 = 0x16BC60;
         }
         namespace filesystem_stdio_dll {
             inline constexpr std::ptrdiff_t VFileSystem017 = 0x2143D0;
             inline constexpr std::ptrdiff_t VAsyncFileSystem2_001 = 0x214610;
         }
         namespace panoramauiclient_dll {
-            inline constexpr std::ptrdiff_t PanoramaUIClient001 = 0x270710;
+            inline constexpr std::ptrdiff_t PanoramaUIClient001 = 0x26F710;
         }
         namespace rendersystemdx11_dll {
             inline constexpr std::ptrdiff_t RenderUtils_001 = 0x434BD0;

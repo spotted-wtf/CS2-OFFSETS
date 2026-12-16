@@ -6,7 +6,7 @@ pub mod cs2_dumper {
             pub const dwCSGOInput: i64 = 0x2574560;
             pub const dwGameRules: i64 = 0x255E3F8;
             pub const dwPlantedC4: i64 = 0x24C4F68;
-            pub const dwEntityList: i64 = 0x27145B0;
+            pub const dwEntityList: i64 = 0x2714590;
             pub const dwGlobalVars: i64 = 0x222AAD0;
             pub const dwPrediction: i64 = 0x255E9C0;
             pub const dwViewAngles: i64 = 0x2574BE8;
@@ -15,7 +15,7 @@ pub mod cs2_dumper {
             pub const dwGlowManager: i64 = 0x255B110;
             pub const dwSensitivity: i64 = 0x255BC48;
             pub const dwLocalPlayerPawn: i64 = 0x255EAB8;
-            pub const dwGameEntitySystem: i64 = 0x27145B0;
+            pub const dwGameEntitySystem: i64 = 0x2714590;
             pub const dwLocalPlayerController: i64 = 0x2536300;
             pub const dwSensitivity_sensitivity: i64 = 0x58;
             pub const dwServerConfirmedReservation: i64 = 0x2575748;
@@ -23,8 +23,8 @@ pub mod cs2_dumper {
         }
         pub mod engine2_dll {
             pub const dwBuildNumber: i64 = 0x6B2D18;
-            pub const dwWindowWidth: i64 = 0x9B42D0;
-            pub const dwWindowHeight: i64 = 0x9B42D4;
+            pub const dwWindowWidth: i64 = 0x9B42D8;
+            pub const dwWindowHeight: i64 = 0x9B42DC;
             pub const dwNetworkGameClient: i64 = 0x9AFB70;
             pub const dwNetworkGameClient_deltaTick: i64 = 0x24C;
             pub const dwNetworkGameClient_maxClients: i64 = 0x240;
@@ -41,7 +41,7 @@ pub mod cs2_dumper {
             pub const dwGameTypes: i64 = 0x1AEFC0;
         }
         pub mod soundsystem_dll {
-            pub const dwSoundSystem: i64 = 0x532470;
+            pub const dwSoundSystem: i64 = 0x532440;
             pub const dwSoundSystem_engineViewData: i64 = 0x6C;
         }
     }

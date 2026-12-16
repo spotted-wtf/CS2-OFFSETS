@@ -11,10 +11,10 @@ public static partial class cs2_dumper {
             public const long SinglePlayerSharedMemory001 = 0x140260;
         }
         public static partial class tier0_dll {
-            public const long VEngineCvar007 = 0x3AC670;
-            public const long TestScriptMgr001 = 0x3A1960;
-            public const long VProcessUtils002 = 0x3A1820;
-            public const long VStringTokenSystem001 = 0x3D3300;
+            public const long VEngineCvar007 = 0x4C7270;
+            public const long TestScriptMgr001 = 0x4B89A0;
+            public const long VProcessUtils002 = 0x4B8860;
+            public const long VStringTokenSystem001 = 0x4EDF00;
         }
         public static partial class client_dll {
             public const long LegacyGameUI001 = 0x223C1A0;
@@ -91,7 +91,7 @@ public static partial class cs2_dumper {
             public const long NavSystem001 = 0x12C000;
         }
         public static partial class particles_dll {
-            public const long ParticleSystemMgr003 = 0x65AEE0;
+            public const long ParticleSystemMgr003 = 0x65AEC0;
         }
         public static partial class vphysics2_dll {
             public const long VPhysics2_Interface_001 = 0x460E60;
@@ -114,16 +114,16 @@ public static partial class cs2_dumper {
             public const long MATCHFRAMEWORK_001 = 0x1B7080;
         }
         public static partial class scenesystem_dll {
-            public const long SceneUtils_001 = 0x676760;
-            public const long SceneSystem_002 = 0x91FB20;
-            public const long RenderingPipelines_001 = 0x675A00;
+            public const long SceneUtils_001 = 0x676740;
+            public const long SceneSystem_002 = 0x91FAE0;
+            public const long RenderingPipelines_001 = 0x6759E0;
         }
         public static partial class soundsystem_dll {
-            public const long SoundSystem001 = 0x532470;
+            public const long SoundSystem001 = 0x532440;
             public const long VMixEditTool001 = 0x5941BBF;
-            public const long SoundOpSystem001 = 0x532B70;
-            public const long SoundOpSystemEdit001 = 0x532A80;
-            public const long SoundBugBugService001_Client = 0x532C90;
+            public const long SoundOpSystem001 = 0x532B40;
+            public const long SoundOpSystemEdit001 = 0x532A50;
+            public const long SoundBugBugService001_Client = 0x532C60;
         }
         public static partial class pulse_system_dll {
             public const long IPulseSystem_001 = 0x238120;
@@ -138,10 +138,10 @@ public static partial class cs2_dumper {
             public const long FlattenedSerializersVersion001 = 0x272A30;
         }
         public static partial class worldrenderer_dll {
-            public const long WorldRendererMgr001 = 0x236D40;
+            public const long WorldRendererMgr001 = 0x236D60;
         }
         public static partial class resourcesystem_dll {
-            public const long ResourceSystem013 = 0x89230;
+            public const long ResourceSystem013 = 0x89240;
         }
         public static partial class scenefilecache_dll {
             public const long SceneFileCache002 = 0x11D478;
@@ -152,18 +152,18 @@ public static partial class cs2_dumper {
             public const long AnimationSystemUtils_001 = 0x83F6D8;
         }
         public static partial class materialsystem2_dll {
-            public const long TextLayout_001 = 0x14BCC0;
-            public const long FontManager_001 = 0x1638E0;
-            public const long MaterialUtils_001 = 0x14BD30;
-            public const long VMaterialSystem2_001 = 0x163530;
-            public const long PostProcessingSystem_001 = 0x14BC60;
+            public const long TextLayout_001 = 0x16BCC0;
+            public const long FontManager_001 = 0x183910;
+            public const long MaterialUtils_001 = 0x16BD30;
+            public const long VMaterialSystem2_001 = 0x183560;
+            public const long PostProcessingSystem_001 = 0x16BC60;
         }
         public static partial class filesystem_stdio_dll {
             public const long VFileSystem017 = 0x2143D0;
             public const long VAsyncFileSystem2_001 = 0x214610;
         }
         public static partial class panoramauiclient_dll {
-            public const long PanoramaUIClient001 = 0x270710;
+            public const long PanoramaUIClient001 = 0x26F710;
         }
         public static partial class rendersystemdx11_dll {
             public const long RenderUtils_001 = 0x434BD0;

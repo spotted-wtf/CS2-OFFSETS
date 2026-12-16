@@ -4,7 +4,7 @@
     "dwCSGOInput": 39273824,
     "dwGameRules": 39183352,
     "dwPlantedC4": 38555496,
-    "dwEntityList": 40977840,
+    "dwEntityList": 40977808,
     "dwGlobalVars": 35826384,
     "dwPrediction": 39184832,
     "dwViewAngles": 39275496,
@@ -13,7 +13,7 @@
     "dwGlowManager": 39170320,
     "dwSensitivity": 39173192,
     "dwLocalPlayerPawn": 39185080,
-    "dwGameEntitySystem": 40977840,
+    "dwGameEntitySystem": 40977808,
     "dwLocalPlayerController": 39019264,
     "dwSensitivity_sensitivity": 88,
     "dwServerConfirmedReservation": 39278408,
@@ -21,8 +21,8 @@
   },
   "engine2.dll": {
     "dwBuildNumber": 7023896,
-    "dwWindowWidth": 10175184,
-    "dwWindowHeight": 10175188,
+    "dwWindowWidth": 10175192,
+    "dwWindowHeight": 10175196,
     "dwNetworkGameClient": 10156912,
     "dwNetworkGameClient_deltaTick": 588,
     "dwNetworkGameClient_maxClients": 576,
@@ -39,7 +39,7 @@
     "dwGameTypes": 1765312
   },
   "soundsystem.dll": {
-    "dwSoundSystem": 5448816,
+    "dwSoundSystem": 5448768,
     "dwSoundSystem_engineViewData": 108
   }
 }

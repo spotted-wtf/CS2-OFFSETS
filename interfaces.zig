@@ -11,10 +11,10 @@ pub const cs2_dumper = struct {
             pub const SinglePlayerSharedMemory001: i64 = 0x140260;
         };
         pub const tier0_dll = struct {
-            pub const VEngineCvar007: i64 = 0x3AC670;
-            pub const TestScriptMgr001: i64 = 0x3A1960;
-            pub const VProcessUtils002: i64 = 0x3A1820;
-            pub const VStringTokenSystem001: i64 = 0x3D3300;
+            pub const VEngineCvar007: i64 = 0x4C7270;
+            pub const TestScriptMgr001: i64 = 0x4B89A0;
+            pub const VProcessUtils002: i64 = 0x4B8860;
+            pub const VStringTokenSystem001: i64 = 0x4EDF00;
         };
         pub const client_dll = struct {
             pub const LegacyGameUI001: i64 = 0x223C1A0;
@@ -91,7 +91,7 @@ pub const cs2_dumper = struct {
             pub const NavSystem001: i64 = 0x12C000;
         };
         pub const particles_dll = struct {
-            pub const ParticleSystemMgr003: i64 = 0x65AEE0;
+            pub const ParticleSystemMgr003: i64 = 0x65AEC0;
         };
         pub const vphysics2_dll = struct {
             pub const VPhysics2_Interface_001: i64 = 0x460E60;
@@ -114,16 +114,16 @@ pub const cs2_dumper = struct {
             pub const MATCHFRAMEWORK_001: i64 = 0x1B7080;
         };
         pub const scenesystem_dll = struct {
-            pub const SceneUtils_001: i64 = 0x676760;
-            pub const SceneSystem_002: i64 = 0x91FB20;
-            pub const RenderingPipelines_001: i64 = 0x675A00;
+            pub const SceneUtils_001: i64 = 0x676740;
+            pub const SceneSystem_002: i64 = 0x91FAE0;
+            pub const RenderingPipelines_001: i64 = 0x6759E0;
         };
         pub const soundsystem_dll = struct {
-            pub const SoundSystem001: i64 = 0x532470;
+            pub const SoundSystem001: i64 = 0x532440;
             pub const VMixEditTool001: i64 = 0x5941BBF;
-            pub const SoundOpSystem001: i64 = 0x532B70;
-            pub const SoundOpSystemEdit001: i64 = 0x532A80;
-            pub const SoundBugBugService001_Client: i64 = 0x532C90;
+            pub const SoundOpSystem001: i64 = 0x532B40;
+            pub const SoundOpSystemEdit001: i64 = 0x532A50;
+            pub const SoundBugBugService001_Client: i64 = 0x532C60;
         };
         pub const pulse_system_dll = struct {
             pub const IPulseSystem_001: i64 = 0x238120;
@@ -138,10 +138,10 @@ pub const cs2_dumper = struct {
             pub const FlattenedSerializersVersion001: i64 = 0x272A30;
         };
         pub const worldrenderer_dll = struct {
-            pub const WorldRendererMgr001: i64 = 0x236D40;
+            pub const WorldRendererMgr001: i64 = 0x236D60;
         };
         pub const resourcesystem_dll = struct {
-            pub const ResourceSystem013: i64 = 0x89230;
+            pub const ResourceSystem013: i64 = 0x89240;
         };
         pub const scenefilecache_dll = struct {
             pub const SceneFileCache002: i64 = 0x11D478;
@@ -152,18 +152,18 @@ pub const cs2_dumper = struct {
             pub const AnimationSystemUtils_001: i64 = 0x83F6D8;
         };
         pub const materialsystem2_dll = struct {
-            pub const TextLayout_001: i64 = 0x14BCC0;
-            pub const FontManager_001: i64 = 0x1638E0;
-            pub const MaterialUtils_001: i64 = 0x14BD30;
-            pub const VMaterialSystem2_001: i64 = 0x163530;
-            pub const PostProcessingSystem_001: i64 = 0x14BC60;
+            pub const TextLayout_001: i64 = 0x16BCC0;
+            pub const FontManager_001: i64 = 0x183910;
+            pub const MaterialUtils_001: i64 = 0x16BD30;
+            pub const VMaterialSystem2_001: i64 = 0x183560;
+            pub const PostProcessingSystem_001: i64 = 0x16BC60;
         };
         pub const filesystem_stdio_dll = struct {
             pub const VFileSystem017: i64 = 0x2143D0;
             pub const VAsyncFileSystem2_001: i64 = 0x214610;
         };
         pub const panoramauiclient_dll = struct {
-            pub const PanoramaUIClient001: i64 = 0x270710;
+            pub const PanoramaUIClient001: i64 = 0x26F710;
         };
         pub const rendersystemdx11_dll = struct {
             pub const RenderUtils_001: i64 = 0x434BD0;

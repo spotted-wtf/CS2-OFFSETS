@@ -10,10 +10,10 @@ class cs2_dumper:
             SaveRestoreDataVersion001 = 0x140230
             SinglePlayerSharedMemory001 = 0x140260
         class tier0_dll:
-            VEngineCvar007 = 0x3AC670
-            TestScriptMgr001 = 0x3A1960
-            VProcessUtils002 = 0x3A1820
-            VStringTokenSystem001 = 0x3D3300
+            VEngineCvar007 = 0x4C7270
+            TestScriptMgr001 = 0x4B89A0
+            VProcessUtils002 = 0x4B8860
+            VStringTokenSystem001 = 0x4EDF00
         class client_dll:
             LegacyGameUI001 = 0x223C1A0
             Source2Client002 = 0x2558600
@@ -81,7 +81,7 @@ class cs2_dumper:
         class navsystem_dll:
             NavSystem001 = 0x12C000
         class particles_dll:
-            ParticleSystemMgr003 = 0x65AEE0
+            ParticleSystemMgr003 = 0x65AEC0
         class vphysics2_dll:
             VPhysics2_Interface_001 = 0x460E60
         class imemanager_dll:
@@ -97,15 +97,15 @@ class cs2_dumper:
             GameTypes001 = 0x1AEFC0
             MATCHFRAMEWORK_001 = 0x1B7080
         class scenesystem_dll:
-            SceneUtils_001 = 0x676760
-            SceneSystem_002 = 0x91FB20
-            RenderingPipelines_001 = 0x675A00
+            SceneUtils_001 = 0x676740
+            SceneSystem_002 = 0x91FAE0
+            RenderingPipelines_001 = 0x6759E0
         class soundsystem_dll:
-            SoundSystem001 = 0x532470
+            SoundSystem001 = 0x532440
             VMixEditTool001 = 0x5941BBF
-            SoundOpSystem001 = 0x532B70
-            SoundOpSystemEdit001 = 0x532A80
-            SoundBugBugService001_Client = 0x532C90
+            SoundOpSystem001 = 0x532B40
+            SoundOpSystemEdit001 = 0x532A50
+            SoundBugBugService001_Client = 0x532C60
         class pulse_system_dll:
             IPulseSystem_001 = 0x238120
         class schemasystem_dll:
@@ -116,9 +116,9 @@ class cs2_dumper:
             SerializedEntitiesVersion001 = 0x28C530
             FlattenedSerializersVersion001 = 0x272A30
         class worldrenderer_dll:
-            WorldRendererMgr001 = 0x236D40
+            WorldRendererMgr001 = 0x236D60
         class resourcesystem_dll:
-            ResourceSystem013 = 0x89230
+            ResourceSystem013 = 0x89240
         class scenefilecache_dll:
             SceneFileCache002 = 0x11D478
             ResponseRulesCache001 = 0x11D350
@@ -126,16 +126,16 @@ class cs2_dumper:
             AnimationSystem_001 = 0x8375F8
             AnimationSystemUtils_001 = 0x83F6D8
         class materialsystem2_dll:
-            TextLayout_001 = 0x14BCC0
-            FontManager_001 = 0x1638E0
-            MaterialUtils_001 = 0x14BD30
-            VMaterialSystem2_001 = 0x163530
-            PostProcessingSystem_001 = 0x14BC60
+            TextLayout_001 = 0x16BCC0
+            FontManager_001 = 0x183910
+            MaterialUtils_001 = 0x16BD30
+            VMaterialSystem2_001 = 0x183560
+            PostProcessingSystem_001 = 0x16BC60
         class filesystem_stdio_dll:
             VFileSystem017 = 0x2143D0
             VAsyncFileSystem2_001 = 0x214610
         class panoramauiclient_dll:
-            PanoramaUIClient001 = 0x270710
+            PanoramaUIClient001 = 0x26F710
         class rendersystemdx11_dll:
             RenderUtils_001 = 0x434BD0
             RenderDeviceMgr001 = 0x4342F0

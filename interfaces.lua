@@ -12,10 +12,10 @@ return {
                 ["SinglePlayerSharedMemory001"] = 0x140260,
             },
             ["tier0_dll"] = {
-                ["VEngineCvar007"] = 0x3AC670,
-                ["TestScriptMgr001"] = 0x3A1960,
-                ["VProcessUtils002"] = 0x3A1820,
-                ["VStringTokenSystem001"] = 0x3D3300,
+                ["VEngineCvar007"] = 0x4C7270,
+                ["TestScriptMgr001"] = 0x4B89A0,
+                ["VProcessUtils002"] = 0x4B8860,
+                ["VStringTokenSystem001"] = 0x4EDF00,
             },
             ["client_dll"] = {
                 ["LegacyGameUI001"] = 0x223C1A0,
@@ -92,7 +92,7 @@ return {
                 ["NavSystem001"] = 0x12C000,
             },
             ["particles_dll"] = {
-                ["ParticleSystemMgr003"] = 0x65AEE0,
+                ["ParticleSystemMgr003"] = 0x65AEC0,
             },
             ["vphysics2_dll"] = {
                 ["VPhysics2_Interface_001"] = 0x460E60,
@@ -115,16 +115,16 @@ return {
                 ["MATCHFRAMEWORK_001"] = 0x1B7080,
             },
             ["scenesystem_dll"] = {
-                ["SceneUtils_001"] = 0x676760,
-                ["SceneSystem_002"] = 0x91FB20,
-                ["RenderingPipelines_001"] = 0x675A00,
+                ["SceneUtils_001"] = 0x676740,
+                ["SceneSystem_002"] = 0x91FAE0,
+                ["RenderingPipelines_001"] = 0x6759E0,
             },
             ["soundsystem_dll"] = {
-                ["SoundSystem001"] = 0x532470,
+                ["SoundSystem001"] = 0x532440,
                 ["VMixEditTool001"] = 0x5941BBF,
-                ["SoundOpSystem001"] = 0x532B70,
-                ["SoundOpSystemEdit001"] = 0x532A80,
-                ["SoundBugBugService001_Client"] = 0x532C90,
+                ["SoundOpSystem001"] = 0x532B40,
+                ["SoundOpSystemEdit001"] = 0x532A50,
+                ["SoundBugBugService001_Client"] = 0x532C60,
             },
             ["pulse_system_dll"] = {
                 ["IPulseSystem_001"] = 0x238120,
@@ -139,10 +139,10 @@ return {
                 ["FlattenedSerializersVersion001"] = 0x272A30,
             },
             ["worldrenderer_dll"] = {
-                ["WorldRendererMgr001"] = 0x236D40,
+                ["WorldRendererMgr001"] = 0x236D60,
             },
             ["resourcesystem_dll"] = {
-                ["ResourceSystem013"] = 0x89230,
+                ["ResourceSystem013"] = 0x89240,
             },
             ["scenefilecache_dll"] = {
                 ["SceneFileCache002"] = 0x11D478,
@@ -153,18 +153,18 @@ return {
                 ["AnimationSystemUtils_001"] = 0x83F6D8,
             },
             ["materialsystem2_dll"] = {
-                ["TextLayout_001"] = 0x14BCC0,
-                ["FontManager_001"] = 0x1638E0,
-                ["MaterialUtils_001"] = 0x14BD30,
-                ["VMaterialSystem2_001"] = 0x163530,
-                ["PostProcessingSystem_001"] = 0x14BC60,
+                ["TextLayout_001"] = 0x16BCC0,
+                ["FontManager_001"] = 0x183910,
+                ["MaterialUtils_001"] = 0x16BD30,
+                ["VMaterialSystem2_001"] = 0x183560,
+                ["PostProcessingSystem_001"] = 0x16BC60,
             },
             ["filesystem_stdio_dll"] = {
                 ["VFileSystem017"] = 0x2143D0,
                 ["VAsyncFileSystem2_001"] = 0x214610,
             },
             ["panoramauiclient_dll"] = {
-                ["PanoramaUIClient001"] = 0x270710,
+                ["PanoramaUIClient001"] = 0x26F710,
             },
             ["rendersystemdx11_dll"] = {
                 ["RenderUtils_001"] = 0x434BD0,

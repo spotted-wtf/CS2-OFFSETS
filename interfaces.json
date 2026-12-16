@@ -10,10 +10,10 @@
     "SinglePlayerSharedMemory001": 1311328
   },
   "tier0.dll": {
-    "VEngineCvar007": 3851888,
-    "TestScriptMgr001": 3807584,
-    "VProcessUtils002": 3807264,
-    "VStringTokenSystem001": 4010752
+    "VEngineCvar007": 5010032,
+    "TestScriptMgr001": 4950432,
+    "VProcessUtils002": 4950112,
+    "VStringTokenSystem001": 5168896
   },
   "client.dll": {
     "LegacyGameUI001": 35897760,
@@ -90,7 +90,7 @@
     "NavSystem001": 1228800
   },
   "particles.dll": {
-    "ParticleSystemMgr003": 6663904
+    "ParticleSystemMgr003": 6663872
   },
   "vphysics2.dll": {
     "VPhysics2_Interface_001": 4591200
@@ -113,16 +113,16 @@
     "MATCHFRAMEWORK_001": 1798272
   },
   "scenesystem.dll": {
-    "SceneUtils_001": 6776672,
-    "SceneSystem_002": 9567008,
-    "RenderingPipelines_001": 6773248
+    "SceneUtils_001": 6776640,
+    "SceneSystem_002": 9566944,
+    "RenderingPipelines_001": 6773216
   },
   "soundsystem.dll": {
-    "SoundSystem001": 5448816,
+    "SoundSystem001": 5448768,
     "VMixEditTool001": 93592511,
-    "SoundOpSystem001": 5450608,
-    "SoundOpSystemEdit001": 5450368,
-    "SoundBugBugService001_Client": 5450896
+    "SoundOpSystem001": 5450560,
+    "SoundOpSystemEdit001": 5450320,
+    "SoundBugBugService001_Client": 5450848
   },
   "pulse_system.dll": {
     "IPulseSystem_001": 2326816
@@ -137,10 +137,10 @@
     "FlattenedSerializersVersion001": 2566704
   },
   "worldrenderer.dll": {
-    "WorldRendererMgr001": 2321728
+    "WorldRendererMgr001": 2321760
   },
   "resourcesystem.dll": {
-    "ResourceSystem013": 561712
+    "ResourceSystem013": 561728
   },
   "scenefilecache.dll": {
     "SceneFileCache002": 1168504,
@@ -151,18 +151,18 @@
     "AnimationSystemUtils_001": 8648408
   },
   "materialsystem2.dll": {
-    "TextLayout_001": 1359040,
-    "FontManager_001": 1456352,
-    "MaterialUtils_001": 1359152,
-    "VMaterialSystem2_001": 1455408,
-    "PostProcessingSystem_001": 1358944
+    "TextLayout_001": 1490112,
+    "FontManager_001": 1587472,
+    "MaterialUtils_001": 1490224,
+    "VMaterialSystem2_001": 1586528,
+    "PostProcessingSystem_001": 1490016
   },
   "filesystem_stdio.dll": {
     "VFileSystem017": 2180048,
     "VAsyncFileSystem2_001": 2180624
   },
   "panoramauiclient.dll": {
-    "PanoramaUIClient001": 2557712
+    "PanoramaUIClient001": 2553616
   },
   "rendersystemdx11.dll": {
     "RenderUtils_001": 4410320,

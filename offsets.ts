@@ -5,7 +5,7 @@ export namespace cs2_dumper {
             export const dwCSGOInput = 0x2574560;
             export const dwGameRules = 0x255E3F8;
             export const dwPlantedC4 = 0x24C4F68;
-            export const dwEntityList = 0x27145B0;
+            export const dwEntityList = 0x2714590;
             export const dwGlobalVars = 0x222AAD0;
             export const dwPrediction = 0x255E9C0;
             export const dwViewAngles = 0x2574BE8;
@@ -14,7 +14,7 @@ export namespace cs2_dumper {
             export const dwGlowManager = 0x255B110;
             export const dwSensitivity = 0x255BC48;
             export const dwLocalPlayerPawn = 0x255EAB8;
-            export const dwGameEntitySystem = 0x27145B0;
+            export const dwGameEntitySystem = 0x2714590;
             export const dwLocalPlayerController = 0x2536300;
             export const dwSensitivity_sensitivity = 0x58;
             export const dwServerConfirmedReservation = 0x2575748;
@@ -22,8 +22,8 @@ export namespace cs2_dumper {
         }
         export namespace engine2_dll {
             export const dwBuildNumber = 0x6B2D18;
-            export const dwWindowWidth = 0x9B42D0;
-            export const dwWindowHeight = 0x9B42D4;
+            export const dwWindowWidth = 0x9B42D8;
+            export const dwWindowHeight = 0x9B42DC;
             export const dwNetworkGameClient = 0x9AFB70;
             export const dwNetworkGameClient_deltaTick = 0x24C;
             export const dwNetworkGameClient_maxClients = 0x240;
@@ -40,7 +40,7 @@ export namespace cs2_dumper {
             export const dwGameTypes = 0x1AEFC0;
         }
         export namespace soundsystem_dll {
-            export const dwSoundSystem = 0x532470;
+            export const dwSoundSystem = 0x532440;
             export const dwSoundSystem_engineViewData = 0x6C;
         }
     }

@@ -12,10 +12,10 @@ pub mod cs2_dumper {
             pub const SinglePlayerSharedMemory001: i64 = 0x140260;
         }
         pub mod tier0_dll {
-            pub const VEngineCvar007: i64 = 0x3AC670;
-            pub const TestScriptMgr001: i64 = 0x3A1960;
-            pub const VProcessUtils002: i64 = 0x3A1820;
-            pub const VStringTokenSystem001: i64 = 0x3D3300;
+            pub const VEngineCvar007: i64 = 0x4C7270;
+            pub const TestScriptMgr001: i64 = 0x4B89A0;
+            pub const VProcessUtils002: i64 = 0x4B8860;
+            pub const VStringTokenSystem001: i64 = 0x4EDF00;
         }
         pub mod client_dll {
             pub const LegacyGameUI001: i64 = 0x223C1A0;
@@ -92,7 +92,7 @@ pub mod cs2_dumper {
             pub const NavSystem001: i64 = 0x12C000;
         }
         pub mod particles_dll {
-            pub const ParticleSystemMgr003: i64 = 0x65AEE0;
+            pub const ParticleSystemMgr003: i64 = 0x65AEC0;
         }
         pub mod vphysics2_dll {
             pub const VPhysics2_Interface_001: i64 = 0x460E60;
@@ -115,16 +115,16 @@ pub mod cs2_dumper {
             pub const MATCHFRAMEWORK_001: i64 = 0x1B7080;
         }
         pub mod scenesystem_dll {
-            pub const SceneUtils_001: i64 = 0x676760;
-            pub const SceneSystem_002: i64 = 0x91FB20;
-            pub const RenderingPipelines_001: i64 = 0x675A00;
+            pub const SceneUtils_001: i64 = 0x676740;
+            pub const SceneSystem_002: i64 = 0x91FAE0;
+            pub const RenderingPipelines_001: i64 = 0x6759E0;
         }
         pub mod soundsystem_dll {
-            pub const SoundSystem001: i64 = 0x532470;
+            pub const SoundSystem001: i64 = 0x532440;
             pub const VMixEditTool001: i64 = 0x5941BBF;
-            pub const SoundOpSystem001: i64 = 0x532B70;
-            pub const SoundOpSystemEdit001: i64 = 0x532A80;
-            pub const SoundBugBugService001_Client: i64 = 0x532C90;
+            pub const SoundOpSystem001: i64 = 0x532B40;
+            pub const SoundOpSystemEdit001: i64 = 0x532A50;
+            pub const SoundBugBugService001_Client: i64 = 0x532C60;
         }
         pub mod pulse_system_dll {
             pub const IPulseSystem_001: i64 = 0x238120;
@@ -139,10 +139,10 @@ pub mod cs2_dumper {
             pub const FlattenedSerializersVersion001: i64 = 0x272A30;
         }
         pub mod worldrenderer_dll {
-            pub const WorldRendererMgr001: i64 = 0x236D40;
+            pub const WorldRendererMgr001: i64 = 0x236D60;
         }
         pub mod resourcesystem_dll {
-            pub const ResourceSystem013: i64 = 0x89230;
+            pub const ResourceSystem013: i64 = 0x89240;
         }
         pub mod scenefilecache_dll {
             pub const SceneFileCache002: i64 = 0x11D478;
@@ -153,18 +153,18 @@ pub mod cs2_dumper {
             pub const AnimationSystemUtils_001: i64 = 0x83F6D8;
         }
         pub mod materialsystem2_dll {
-            pub const TextLayout_001: i64 = 0x14BCC0;
-            pub const FontManager_001: i64 = 0x1638E0;
-            pub const MaterialUtils_001: i64 = 0x14BD30;
-            pub const VMaterialSystem2_001: i64 = 0x163530;
-            pub const PostProcessingSystem_001: i64 = 0x14BC60;
+            pub const TextLayout_001: i64 = 0x16BCC0;
+            pub const FontManager_001: i64 = 0x183910;
+            pub const MaterialUtils_001: i64 = 0x16BD30;
+            pub const VMaterialSystem2_001: i64 = 0x183560;
+            pub const PostProcessingSystem_001: i64 = 0x16BC60;
         }
         pub mod filesystem_stdio_dll {
             pub const VFileSystem017: i64 = 0x2143D0;
             pub const VAsyncFileSystem2_001: i64 = 0x214610;
         }
         pub mod panoramauiclient_dll {
-            pub const PanoramaUIClient001: i64 = 0x270710;
+            pub const PanoramaUIClient001: i64 = 0x26F710;
         }
         pub mod rendersystemdx11_dll {
             pub const RenderUtils_001: i64 = 0x434BD0;

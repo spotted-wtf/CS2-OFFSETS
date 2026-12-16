@@ -5,7 +5,7 @@ class cs2_dumper:
             dwCSGOInput = 0x2574560
             dwGameRules = 0x255E3F8
             dwPlantedC4 = 0x24C4F68
-            dwEntityList = 0x27145B0
+            dwEntityList = 0x2714590
             dwGlobalVars = 0x222AAD0
             dwPrediction = 0x255E9C0
             dwViewAngles = 0x2574BE8
@@ -14,15 +14,15 @@ class cs2_dumper:
             dwGlowManager = 0x255B110
             dwSensitivity = 0x255BC48
             dwLocalPlayerPawn = 0x255EAB8
-            dwGameEntitySystem = 0x27145B0
+            dwGameEntitySystem = 0x2714590
             dwLocalPlayerController = 0x2536300
             dwSensitivity_sensitivity = 0x58
             dwServerConfirmedReservation = 0x2575748
             dwGameEntitySystem_highestEntityIndex = 0x2120
         class engine2_dll:
             dwBuildNumber = 0x6B2D18
-            dwWindowWidth = 0x9B42D0
-            dwWindowHeight = 0x9B42D4
+            dwWindowWidth = 0x9B42D8
+            dwWindowHeight = 0x9B42DC
             dwNetworkGameClient = 0x9AFB70
             dwNetworkGameClient_deltaTick = 0x24C
             dwNetworkGameClient_maxClients = 0x240
@@ -36,5 +36,5 @@ class cs2_dumper:
         class matchmaking_dll:
             dwGameTypes = 0x1AEFC0
         class soundsystem_dll:
-            dwSoundSystem = 0x532470
+            dwSoundSystem = 0x532440
             dwSoundSystem_engineViewData = 0x6C
